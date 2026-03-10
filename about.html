@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us — Bespoke Solutions Limited | Kigali, Rwanda</title>
+    <meta name="description"
+        content="Bespoke Solutions Limited is a Kigali-based technology-first design and prototyping studio specialising in digital fashion, 3D visualisation, virtual prototyping, and on-demand manufacturing." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600;1,700&family=Inter:wght@300;400;500;600;700&family=Barlow+Condensed:wght@400;600;700;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="about.css" />
+</head>
+
+<body class="about-page">
+
+    <!-- ========== NAVIGATION ========== -->
+    <nav class="nav" id="main-nav">
+        <div class="nav__inner">
+            <a href="index.html" class="nav__logo-link">
+                <img src="assets/logo.png" alt="Bespoke Solutions Limited" class="nav__logo-img" />
+                <span class="nav__logo-text">BESPOKE<br /><span>SOLUTIONS</span></span>
+            </a>
+            <ul class="nav__links" id="nav-links">
+                <li class="nav__item nav__item--dropdown">
+                    <a href="../index.html#services">SERVICES <span class="nav__chevron">▾</span></a>
+                    <div class="nav__dropdown">
+                        <a href="services/digital-fashion.html">Bespoke Digital Fashion</a>
+                        <a href="services/3d-visualization.html">3D Product Visualisation</a>
+                        <a href="services/virtual-prototyping.html">Virtual Prototyping</a>
+                        <a href="services/ai-design-platform.html">AI Design Platform</a>
+                        <a href="services/digital-sampling.html">Digital Sampling & E-Commerce</a>
+                        <a href="services/on-demand-manufacturing.html">On-Demand Manufacturing</a>
+                    </div>
+                </li>
+                <li><a href="ai-platform.html">AI PLATFORM</a></li>
+                <li><a href="case-studies.html">CASE STUDIES</a></li>
+                <li><a href="about.html" class="nav__active">ABOUT US</a></li>
+                <li><a href="#">CAREERS</a></li>
+                <li><a href="#contact" class="nav__cta">CONTACT US</a></li>
+            </ul>
+            <button class="nav__hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ========== PAGE HEADER ========== -->
+    <section class="about-hero">
+        <div class="about-hero__particles" id="particles"></div>
+        <div class="about-hero__inner">
+            <div class="about-hero__logo-wrap">
+                <img src="assets/logo.png" alt="Bespoke Solutions Limited" class="about-hero__logo" />
+            </div>
+            <div class="about-hero__content">
+                <div class="about-hero__eyebrow">Est. 2024 · Kigali, Rwanda</div>
+                <h1 class="about-hero__headline">
+                    <em>About Bespoke<br />Solutions Limited</em>
+                </h1>
+                <p class="about-hero__sub">We are a technology-first design and prototyping company specialised in
+                    digital clothing, 3D visualisation, and virtual prototyping. Using a pioneering digital-first
+                    approach, we drastically reduce material waste and eliminate traditional production inefficiencies —
+                    offering an end-to-end creative experience from concept to creation.</p>
+            </div>
+        </div>
+        <div class="about-hero__workflow">
+            <div class="about-hero__workflow-inner">
+                <div class="workflow-step">
+                    <div class="workflow-step__icon">
+                        <svg viewBox="0 0 32 32" fill="none">
+                            <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="1.5" />
+                            <path d="M10 16l4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <span>Digital Brief</span>
+                </div>
+                <div class="workflow-arrow">→</div>
+                <div class="workflow-step">
+                    <div class="workflow-step__icon">
+                        <svg viewBox="0 0 32 32" fill="none">
+                            <rect x="4" y="4" width="24" height="24" rx="3" stroke="currentColor" stroke-width="1.5" />
+                            <path d="M10 16l3 3 9-9" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <span>AI Design</span>
+                </div>
+                <div class="workflow-arrow">→</div>
+                <div class="workflow-step">
+                    <div class="workflow-step__icon">
+                        <svg viewBox="0 0 32 32" fill="none">
+                            <path d="M16 4l12 8v8l-12 8L4 20v-8z" stroke="currentColor" stroke-width="1.5"
+                                stroke-linejoin="round" />
+                            <path d="M4 12l12 8 12-8" stroke="currentColor" stroke-width="1.5" />
+                        </svg>
+                    </div>
+                    <span>3D Prototype</span>
+                </div>
+                <div class="workflow-arrow">→</div>
+                <div class="workflow-step">
+                    <div class="workflow-step__icon">
+                        <svg viewBox="0 0 32 32" fill="none">
+                            <path d="M6 28V12l10-8 10 8v16" stroke="currentColor" stroke-width="1.5"
+                                stroke-linejoin="round" />
+                            <rect x="13" y="18" width="6" height="10" stroke="currentColor" stroke-width="1.5" />
+                        </svg>
+                    </div>
+                    <span>Approval</span>
+                </div>
+                <div class="workflow-arrow">→</div>
+                <div class="workflow-step workflow-step--final">
+                    <div class="workflow-step__icon">
+                        <svg viewBox="0 0 32 32" fill="none">
+                            <path d="M4 8h24v16a4 4 0 01-4 4H8a4 4 0 01-4-4V8z" stroke="currentColor"
+                                stroke-width="1.5" />
+                            <path d="M4 8l12 9 12-9" stroke="currentColor" stroke-width="1.5" />
+                        </svg>
+                    </div>
+                    <span>Production</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== MISSION & VALUES ========== -->
+    <section class="mission">
+        <div class="mission__inner">
+            <div class="mission__left">
+                <div class="mission__eyebrow">Why We Exist</div>
+                <h2 class="mission__title"><em>A New Standard<br />for Creative<br />Production</em></h2>
+            </div>
+            <div class="mission__right">
+                <p class="mission__text">The fashion and design industries have long relied on physical prototyping — a
+                    process that is wasteful, slow, and expensive. Bespoke Solutions Limited was founded to change that.
+                    By integrating advanced 3D design tools, AI-powered platforms, and precision digital manufacturing,
+                    we give brands and designers the ability to create more with less — less waste, less time, and less
+                    uncertainty.</p>
+                <div class="mission__stats">
+                    <div class="mission__stat">
+                        <span class="mission__stat-val">98%</span>
+                        <span class="mission__stat-label">Reduction in physical samples</span>
+                    </div>
+                    <div class="mission__stat">
+                        <span class="mission__stat-val">6hr</span>
+                        <span class="mission__stat-label">Average digital prototype turnaround</span>
+                    </div>
+                    <div class="mission__stat">
+                        <span class="mission__stat-val">100%</span>
+                        <span class="mission__stat-label">Digital-first workflow</span>
+                    </div>
+                </div>
+                <div class="mission__values">
+                    <div class="mission__value">
+                        <div class="mission__value-icon">🌱</div>
+                        <div>
+                            <strong>Sustainability First</strong>
+                            <p>Every digital prototype saves material. Every saved material reduces impact.</p>
+                        </div>
+                    </div>
+                    <div class="mission__value">
+                        <div class="mission__value-icon">⚡</div>
+                        <div>
+                            <strong>Technology Forward</strong>
+                            <p>We invest in the tools that will define the next decade of design.</p>
+                        </div>
+                    </div>
+                    <div class="mission__value">
+                        <div class="mission__value-icon">🤝</div>
+                        <div>
+                            <strong>African Excellence</strong>
+                            <p>Proudly built in Rwanda, designed for the world.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== ORIGIN STORY ========== -->
+    <section class="origin">
+        <div class="origin__inner">
+            <div class="origin__text-col">
+                <div class="origin__eyebrow">How It Started</div>
+                <h2 class="origin__title"><em>Born at Kepler.<br />Built for the World.</em></h2>
+                <p>It started with a single moment. Mihigo Prince and Uzziel McCall were students when they attended the
+                    launch of <strong>Kepler University's Incubation Program</strong> in Kigali — an event designed to
+                    ignite entrepreneurial ambition in the next generation of African innovators.</p>
+                <p>Standing in that room, surrounded by the energy of possibility, the two friends looked at each other
+                    and asked the same question: <em>why does the fashion and design industry still operate the way it
+                        did 50 years ago?</em> Mountains of wasted fabric. Weeks of physical sampling. Thousands of
+                    dollars spent before a single item ever reached a customer.</p>
+                <p>The answer they built was <strong>Bespoke Solutions Limited</strong> — a studio where creativity is
+                    unlocked through technology and production is reinvented through precision. From that incubation
+                    spark, they drew on Mihigo's design and strategy expertise and Uzziel's deep knowledge of
+                    manufacturing workflows and AI tooling to create a truly end-to-end digital production house.</p>
+                <p>Kigali was not just their home — it became their launchpad. And what began in a Kepler programme has
+                    grown into a company serving brands across Africa and beyond.</p>
+            </div>
+            <div class="origin__timeline">
+                <div class="origin__node">
+                    <div class="origin__node-dot"></div>
+                    <div class="origin__node-content">
+                        <span class="origin__node-date">2023</span>
+                        <h4>The Kepler Spark</h4>
+                        <p>Mihigo and Uzziel attend the Kepler University Incubation Program launch and identify the
+                            digital gap in fashion production.</p>
+                    </div>
+                </div>
+                <div class="origin__node">
+                    <div class="origin__node-dot"></div>
+                    <div class="origin__node-content">
+                        <span class="origin__node-date">Early 2024</span>
+                        <h4>Research & Validation</h4>
+                        <p>Six months of deep research into CLO3D, AI pattern tools, and on-demand textile
+                            manufacturing. First client briefs taken pro bono.</p>
+                    </div>
+                </div>
+                <div class="origin__node">
+                    <div class="origin__node-dot"></div>
+                    <div class="origin__node-content">
+                        <span class="origin__node-date">Mid 2024</span>
+                        <h4>Bespoke Solutions Founded</h4>
+                        <p>Officially incorporated in Kigali, Rwanda. First paying client — a virtual runway collection
+                            produced in 14 days with zero physical samples.</p>
+                    </div>
+                </div>
+                <div class="origin__node origin__node--current">
+                    <div class="origin__node-dot"></div>
+                    <div class="origin__node-content">
+                        <span class="origin__node-date">2025–Present</span>
+                        <h4>Scaling the Vision</h4>
+                        <p>BSL AI Platform launched in beta. Full production pipeline live. Clients across Rwanda, East
+                            Africa, and international markets.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOUNDERS & LEADERSHIP ========== -->
+    <section class="team">
+        <div class="team__inner">
+            <div class="team__header">
+                <div class="team__eyebrow">People</div>
+                <h2 class="team__title"><em>Our Founders &<br />Leadership</em></h2>
+                <p class="team__sub">A team of experts in AI-driven design, digital fashion, 3D visualisation, and
+                    supply chain optimisation — united by a mission to redefine production through technology.</p>
+            </div>
+
+            <div class="team__founders-grid">
+
+                <!-- Mihigo Prince -->
+                <div class="team-card team-card--founder">
+                    <div class="team-card__photo-wrap">
+                        <img src="assets/founder.png" alt="Mihigo Prince — Founder & CEO" class="team-card__photo" />
+                        <div class="team-card__photo-accent"></div>
+                    </div>
+                    <div class="team-card__body">
+                        <div class="team-card__badge">Founder & CEO</div>
+                        <h3 class="team-card__name">Mihigo Prince</h3>
+                        <p class="team-card__bio">Mihigo Prince founded Bespoke Solutions Limited with a singular
+                            vision: to bring the power of digital design and virtual prototyping to Africa and the
+                            world. With a background spanning fashion design, technology entrepreneurship, and supply
+                            chain strategy, Prince identified the systemic inefficiencies of traditional production and
+                            built a company dedicated to eliminating them.</p>
+                        <p class="team-card__bio">Under his leadership, Bespoke Solutions has pioneered the use of
+                            AI-assisted design tools, photorealistic 3D rendering, and on-demand digital manufacturing —
+                            establishing Kigali as a hub for technology-driven creative production.</p>
+                        <div class="team-card__expertise">
+                            <span>AI-Driven Design</span>
+                            <span>Digital Fashion</span>
+                            <span>Supply Chain</span>
+                            <span>3D Visualisation</span>
+                            <span>Business Strategy</span>
+                        </div>
+                        <div class="team-card__links">
+                            <a href="#" class="team-card__link">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z" />
+                                    <circle cx="4" cy="4" r="2" />
+                                </svg>
+                                LinkedIn
+                            </a>
+                            <a href="mailto:prince@bespokesolutions.rw" class="team-card__link">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path
+                                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                    <polyline points="22,6 12,13 2,6" />
+                                </svg>
+                                Email
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Uzziel McCall -->
+                <div class="team-card team-card--founder">
+                    <div class="team-card__photo-wrap">
+                        <img src="assets/cofounder_uzziel.png" alt="Uzziel McCall — Co-Founder"
+                            class="team-card__photo" />
+                        <div class="team-card__photo-accent"></div>
+                    </div>
+                    <div class="team-card__body">
+                        <div class="team-card__badge">Co-Founder & Head of Production</div>
+                        <h3 class="team-card__name">Uzziel McCall</h3>
+                        <p class="team-card__bio">Uzziel McCall is the production and technology backbone of Bespoke
+                            Solutions Limited. His expertise spans on-demand manufacturing, digital sampling workflows,
+                            and AI design tooling — the three pillars that make BSL's end-to-end digital production
+                            pipeline possible.</p>
+                        <p class="team-card__bio">Having co-founded BSL alongside Mihigo after the Kepler University
+                            Incubation Program launch, Uzziel designed and built the company's manufacturing
+                            infrastructure from the ground up — ensuring that every digital creation can be precisely
+                            and sustainably brought into the physical world.</p>
+                        <div class="team-card__expertise">
+                            <span>On-Demand Manufacturing</span>
+                            <span>Digital Sampling</span>
+                            <span>AI Design</span>
+                            <span>Production Workflow</span>
+                            <span>Supply Chain Tech</span>
+                        </div>
+                        <div class="team-card__links">
+                            <a href="#" class="team-card__link">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z" />
+                                    <circle cx="4" cy="4" r="2" />
+                                </svg>
+                                LinkedIn
+                            </a>
+                            <a href="mailto:uzziel@bespokesolutions.rw" class="team-card__link">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path
+                                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                    <polyline points="22,6 12,13 2,6" />
+                                </svg>
+                                Email
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Team pillars below founders -->
+            <div class="team__pillars">
+                <div class="team-pillar">
+                    <div class="team-pillar__icon">🎨</div>
+                    <h4>Design Team</h4>
+                    <p>Expert 3D artists and digital fashion designers with experience in CLO3D, Marvelous Designer,
+                        Blender, and Cinema 4D — specialised in garment simulation and photorealistic rendering.</p>
+                </div>
+                <div class="team-pillar">
+                    <div class="team-pillar__icon">🤖</div>
+                    <h4>AI & Technology</h4>
+                    <p>Engineers building our proprietary AI design platform — integrating generative AI, pattern
+                        prediction, and real-time design variation into a seamless subscription product.</p>
+                </div>
+                <div class="team-pillar">
+                    <div class="team-pillar__icon">🏭</div>
+                    <h4>Production</h4>
+                    <p>Precision manufacturing specialists managing digital-to-physical fulfilment — from file
+                        preparation to small-batch textile printing and assembly.</p>
+                </div>
+                <div class="team-pillar">
+                    <div class="team-pillar__icon">📊</div>
+                    <h4>Client Strategy</h4>
+                    <p>Account managers and creative strategists who bridge the gap between client vision and
+                        technical execution — ensuring every project is delivered on time and on brief.</p>
+                </div>
+            </div>
+
+        </div><!-- end pillars -->
+        </div>
+    </section>
+
+    <!-- ========== GET IN TOUCH ========== -->
+    <section class="about-contact" id="contact">
+        <div class="about-contact__inner">
+            <div class="about-contact__content">
+                <div class="about-contact__eyebrow">Get in Touch</div>
+                <h2 class="about-contact__title"><em>Ready to Accelerate<br />Your Creative Workflow?</em></h2>
+                <p class="about-contact__text">Whether you're a fashion brand, retailer, product designer, or creative
+                    agency — we're ready to sit at your front row and build something extraordinary together.</p>
+                <div class="about-contact__details">
+                    <div class="contact-detail">
+                        <span class="contact-detail__label">Founder</span>
+                        <span class="contact-detail__val">Mihigo Prince</span>
+                    </div>
+                    <div class="contact-detail">
+                        <span class="contact-detail__label">General Enquiries</span>
+                        <a href="mailto:hello@bespokesolutions.rw"
+                            class="contact-detail__val">hello@bespokesolutions.rw</a>
+                    </div>
+                    <div class="contact-detail">
+                        <span class="contact-detail__label">New Projects</span>
+                        <a href="mailto:projects@bespokesolutions.rw"
+                            class="contact-detail__val">projects@bespokesolutions.rw</a>
+                    </div>
+                    <div class="contact-detail">
+                        <span class="contact-detail__label">Location</span>
+                        <span class="contact-detail__val">Kigali, Rwanda</span>
+                    </div>
+                </div>
+                <a href="mailto:hello@bespokesolutions.rw" class="btn btn--offwhite">Start a Conversation <span
+                        class="btn-arrow">→</span></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="footer__cta-band">
+            <div class="footer__cta-inner">
+                <div class="footer__cta-left">
+                    <div class="footer__eyebrow">Ready to Begin?</div>
+                    <h2 class="footer__headline"><em>Let's Build a<br />Sustainable Future.</em></h2>
+                    <p class="footer__sub">Are you ready to accelerate your creative workflow and production efficiency?
+                        Pull up a virtual seat and share your vision with us.</p>
+                    <a href="mailto:hello@bespokesolutions.rw" class="btn btn--offwhite-dark">CONTACT US <span
+                            class="btn-arrow">→</span></a>
+                </div>
+                <div class="footer__cta-right">
+                    <img src="assets/logo.png" alt="Bespoke Solutions Limited" class="footer__logo-large" />
+                </div>
+            </div>
+        </div>
+
+        <div class="footer__links-band">
+            <div class="footer__links-inner">
+                <div class="footer__col">
+                    <img src="assets/logo.png" alt="BSL Logo" class="footer__col-logo" />
+                    <h4 class="footer__col-title">FOLLOW US</h4>
+                    <div class="footer__socials">
+                        <a href="#" class="social-link">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" />
+                                <circle cx="12" cy="12" r="4" />
+                                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                            </svg>
+                            Instagram
+                        </a>
+                        <a href="#" class="social-link">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z" />
+                                <circle cx="4" cy="4" r="2" />
+                            </svg>
+                            LinkedIn
+                        </a>
+                        <a href="#" class="social-link">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.32 6.32 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.75a8.22 8.22 0 004.8 1.54V6.84a4.85 4.85 0 01-1.03-.15z" />
+                            </svg>
+                            TikTok
+                        </a>
+                    </div>
+                </div>
+                <div class="footer__col">
+                    <h4 class="footer__col-title">PAGES</h4>
+                    <ul>
+                        <li><a href="index.html#services">SERVICES</a></li>
+                        <li><a href="ai-platform.html">AI PLATFORM</a></li>
+                        <li><a href="case-studies.html">CASE STUDIES</a></li>
+                        <li><a href="about.html">ABOUT US</a></li>
+                        <li><a href="#">CAREERS</a></li>
+                        <li><a href="#contact">CONTACT US</a></li>
+                        <li><a href="#">CLIENT PORTAL</a></li>
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <h4 class="footer__col-title">LOCATIONS</h4>
+                    <div class="footer__location">
+                        <div class="footer__location-pin">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
+                                <circle cx="12" cy="10" r="3" />
+                            </svg>
+                        </div>
+                        <div>
+                            <strong>Kigali</strong>
+                            <span>RWANDA</span>
+                        </div>
+                    </div>
+                    <p class="footer__location-note">Serving clients across Africa, Europe and the Americas.</p>
+                </div>
+                <div class="footer__col">
+                    <h4 class="footer__col-title">CONTACT</h4>
+                    <ul class="footer__contact-list">
+                        <li><span class="footer__contact-label">Email</span><a
+                                href="mailto:hello@bespokesolutions.rw">hello@bespokesolutions.rw</a></li>
+                        <li><span class="footer__contact-label">New Business</span><a
+                                href="mailto:projects@bespokesolutions.rw">projects@bespokesolutions.rw</a></li>
+                        <li><span class="footer__contact-label">Founder</span><span>Mihigo Prince</span></li>
+                        <li><span class="footer__contact-label">HQ</span><span>Kigali, Rwanda</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer__wordmark-band">
+            <div class="footer__wordmark">BESPOKE SOLUTIONS</div>
+            <div class="footer__show-more">SHOW MORE CONTENT →</div>
+        </div>
+        <div class="footer__bottom">
+            <span>© 2026 Bespoke Solutions Limited. All rights reserved. Kigali, Rwanda.</span>
+            <div class="footer__bottom-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

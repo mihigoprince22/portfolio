@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Case Studies — Bespoke Solutions Limited</title>
+    <meta name="description"
+        content="Explore Bespoke Solutions Limited's full portfolio of digital fashion, 3D visualisation, virtual prototyping, AI design, and on-demand manufacturing projects." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600;1,700&family=Inter:wght@300;400;500;600;700&family=Barlow+Condensed:wght@400;600;700;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="pages.css" />
+</head>
+
+<body>
+
+    <nav class="nav" id="main-nav">
+        <div class="nav__inner">
+            <a href="index.html" class="nav__logo-link">
+                <img src="assets/logo.png" alt="Bespoke Solutions Limited" class="nav__logo-img" />
+                <span class="nav__logo-text">BESPOKE<br /><span>SOLUTIONS</span></span>
+            </a>
+            <ul class="nav__links" id="nav-links">
+                <li class="nav__item nav__item--dropdown">
+                    <a href="index.html#services">SERVICES <span class="nav__chevron">▾</span></a>
+                    <div class="nav__dropdown">
+                        <a href="services/digital-fashion.html">Bespoke Digital Fashion</a>
+                        <a href="services/3d-visualization.html">3D Product Visualisation</a>
+                        <a href="services/virtual-prototyping.html">Virtual Prototyping</a>
+                        <a href="services/ai-design-platform.html">AI Design Platform</a>
+                        <a href="services/digital-sampling.html">Digital Sampling & E-Commerce</a>
+                        <a href="services/on-demand-manufacturing.html">On-Demand Manufacturing</a>
+                    </div>
+                </li>
+                <li><a href="ai-platform.html">AI PLATFORM</a></li>
+                <li><a href="case-studies.html" class="nav__active">CASE STUDIES</a></li>
+                <li><a href="about.html">ABOUT US</a></li>
+                <li><a href="#">CAREERS</a></li>
+                <li><a href="#contact" class="nav__cta">CONTACT US</a></li>
+            </ul>
+            <button class="nav__hamburger" id="hamburger"
+                aria-label="Menu"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="page-hero" style="min-height:50vh;display:flex;flex-direction:column;justify-content:flex-end;">
+        <div class="page-hero__inner">
+            <div class="breadcrumb"><a href="index.html">Home</a> / <span>Case Studies</span></div>
+            <div class="page-hero__eyebrow">Our Portfolio</div>
+            <h1 class="page-hero__title"><em>Work That<br />Speaks for Itself.</em></h1>
+            <p class="page-hero__sub">From virtual runways to precision-manufactured accessories, every BSL project is
+                built on one principle: design digitally, produce exactly, eliminate waste entirely.</p>
+        </div>
+    </section>
+
+    <!-- FILTER + GRID -->
+    <section class="section-light" id="work">
+        <div class="container">
+            <div class="filter-tabs" id="filter-tabs">
+                <button class="filter-tab active" data-filter="all">All Projects</button>
+                <button class="filter-tab" data-filter="digital-fashion">Digital Fashion</button>
+                <button class="filter-tab" data-filter="3d-viz">3D Visualisation</button>
+                <button class="filter-tab" data-filter="prototyping">Virtual Prototyping</button>
+                <button class="filter-tab" data-filter="manufacturing">Manufacturing</button>
+                <button class="filter-tab" data-filter="ecommerce">E-Commerce</button>
+                <button class="filter-tab" data-filter="ai-design">AI Design</button>
+            </div>
+
+            <div class="cs-grid" id="cs-grid">
+
+                <!-- 1. Virtual Runway -->
+                <div class="cs-card" data-category="digital-fashion">
+                    <div class="cs-card__media">
+                        <img src="assets/case_runway.png" alt="Virtual Runway Collection" class="cs-card__img" />
+                        <div class="cs-card__badge">Digital Fashion</div>
+                    </div>
+                    <div class="cs-card__body">
+                        <div class="cs-card__client">Couture Collective Rwanda</div>
+                        <h2 class="cs-card__title">Virtual Runway Collection</h2>
+                        <div class="cs-card__challenge">
+                            <span class="cs-card__label">The Challenge</span>
+                            A Kigali-based fashion collective needed a full 12-look collection presented for
+                            international buyers — but had zero budget for physical sampling or venue hire.
+                        </div>
+                        <div class="cs-card__approach">
+                            <span class="cs-card__label">Our Approach</span>
+                            BSL designed all 12 looks entirely in CLO3D, with custom fabric simulations, accessory
+                            renders, and a stylised virtual runway environment produced as a video lookbook.
+                        </div>
+                        <div class="cs-card__outcome">
+                            <span class="cs-card__label">Outcome</span>
+                            Collection delivered in 14 calendar days. Zero physical samples required. Three
+                            international wholesale orders placed from the digital lookbook alone.
+                        </div>
+                        <div class="cs-card__metrics">
+                            <div class="cs-card__metric"><span class="cs-card__metric-val">14d</span><span
+                                    class="cs-card__metric-lbl">Delivery time</span></div>
+                            <div class="cs-card__metric"><span class="cs-card__metric-val">0</span><span
+                                    class="cs-card__metric-lbl">Physical samples</span></div>
+                            <div class="cs-card__metric"><span class="cs-card__metric-val">3</span><span
+                                    class="cs-card__metric-lbl">Wholesale orders won</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. 3D Showroom -->
+                <div class="cs-card" data-category="3d-viz">
+                    <div class="cs-card__media">
+                        <img src="assets/case_showroom.png" alt="3D Interior Spaces" class="cs-card__img" />
+                        <div class="cs-card__badge">3D Visualisation</div>
+                    </div>
+                    <div class="cs-card__body">
+                        <div class="cs-card__client">Kigali Design Firm</div>
+                        <h2 class="cs-card__title">3D Interior Spaces & Virtual Showroom</h2>
+                        <div class="cs-card__challenge">
+                            <span class="cs-card__label">The Challenge</span>
+                            An interior design firm needed to present three completed project proposals to clients in
+                            Europe and the UAE — without travel or physical show homes available.
+                        </div>
+                        <div class="cs-card__approach">
+                            <span class="cs-card__label">Our Approach</span>
+                            BSL produced fully photorealistic 3D renders of all three proposed spaces — with day/night
+                            lighting variants, interactive 360° views, and a virtual walkthrough video for each.
+                        </div>
+                        <div class="cs-card__outcome">
+                            <span class="cs-card__label">Outcome</span>
+                            All three proposals accepted by international clients on the strength of the renders alone.
+                            Project timeline compressed from 6 weeks to 8 days.
+                        </div>
+                        <div class="cs-card__metrics">
+                            <div class="cs-card__metric"><span class="cs-card__metric-val">8d</span><span
+                                    class="cs-card__metric-lbl">Delivery time</span></div>
+                            <div class="cs-card__metric"><span class="cs-card__metric-val">3/3</span><span
+                                    class="cs-card__metric-lbl">Proposals accepted</span></div>
+                            <div class="cs-card__metric"><span class="cs-card__metric-val">100%</span><span
+                                    class="cs-card__metric-lbl">Remote delivery</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. Footwear -->
+                <div class="cs-card" data-category="prototyping">
+                    <div class="cs-card__media">
+                        <img src="assets/case_footwear.png" alt="Virtual-to-Physical Footwear" class="cs-card__img" />
+                        <div class="cs-card__badge">Virtual Prototyping</div>
+                    </div>
+                    <div class="cs-card__body">
+                        <div class="cs-card__client">E-Commerce Footwear Retailer</div>
+                        <h2 class="cs-card__title">Virtual-to-Physical Footwear Prototyping</h2>
+                        <div class="cs-card__challenge">
+                            <span class="cs-card__label">The Challenge</span>
+                            A footwear brand was spending $18,000 per season on physical prototyping — with a 6-week
+                            approval cycle and frequent sample rejections requiring costly re-runs.
+                        </div>
+                        <div class="cs-card__approach">
+                            <span class="cs-card__label">Our Approach</span>
+                            BSL built a digital prototyping workflow: 3D shoe models with full material simulation,
+                            stress-testing renders, and colour variant generation — all approved digitally before a
+                            single physical sample was commissioned.
+                        </div>
+                        <div class="cs-card__outcome">
+                            <span class="cs-card__label">Outcome</span>
+                            Physical sampling reduced by 90%. Approval cycle compressed from 6 weeks to 9 days. Seasonal
+                            prototyping cost reduced by 74%.
+                        </div>
+                        <div class="cs-card__metrics">
+                            <div class="cs-card__metric"><span class="cs-card__metric-val">90%</span><span
+                                    class="cs-card__metric-lbl">Fewer physical samples</span></div>
+                            <div class="cs-card__metric"><span class="cs-card__metric-val">74%</span><span
+                                    class="cs-card__metric-lbl">Cost reduction</span></div>
+                            <div class="cs-card__metric"><span class="cs-card__metric-val">9d</span><span
+                                    class="cs-card__metric-lbl">Approval cycle</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. Accessories -->
+                <div class="cs-card" data-category="manufacturing">
+                    <div class="cs-card__media">
+                        <img src="assets/case_accessories.png" alt="On-Demand Accessories" class="cs-card__img" />
+                        <div class="cs-card__badge">Manufacturing</div>
+                    </div>
+                    <div class="cs-card__body">
+                        <div class="cs-card__client">African Retail Brand</div>
+                        <h2 class="cs-card__title">On-Demand Custom Accessories Collection</h2>
+                        <div class="cs-card__challenge">
+                            <span class="cs-card__label">The Challenge</span>
+                            A premium accessories brand wanted to launch a seasonal limited-edition line — but faced
+                            minimum order quantities of 500 units from traditional manufacturers, resulting in overstock
+                            and markdowns.
+                        </div>
+                        <div class="cs-card__approach">
+                            <span class="cs-card__label">Our Approach</span>
+                            BSL designed the entire collection digitally, using the AI Platform for pattern generation.
+                            Production was fulfilled on-demand via precision digital printing — no minimums, no
+                            overstock.
+                        </div>
+                        <div class="cs-card__outcome">
+                            <span class="cs-card__label">Outcome</span>
+                            50-unit initial run sold out in 4 days. Three reorders placed within the month. Zero unsold
+                            stock at season end.
+                        </div>
+                        <div class="cs-card__metrics">
+                            <div class="cs-card__metric"><span class="cs-card__metric-val">50u</span><span
+                                    class="cs-card__metric-lbl">Initial run</span></div>
+                            <div class="cs-card__metric"><span class="cs-card__metric-val">4d</span><span
+                                    class="cs-card__metric-lbl">Sell-out time</span></div>
+                            <div class="cs-card__metric"><span class="cs-card__metric-val">0%</span><span
+                                    class="cs-card__metric-lbl">Overstock</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5. Configurator -->
+                <div class="cs-card" data-category="ecommerce">
+                    <div class="cs-card__media">
+                        <img src="assets/case_configurator.png" alt="Product Configurator" class="cs-card__img" />
+                        <div class="cs-card__badge">E-Commerce</div>
+                    </div>
+                    <div class="cs-card__body">
+                        <div class="cs-card__client">D2C Fashion Brand</div>
+                        <h2 class="cs-card__title">Interactive 3D Product Configurator</h2>
+                        <div class="cs-card__challenge">
+                            <span class="cs-card__label">The Challenge</span>
+                            A direct-to-consumer brand had a 28% return rate driven by customers mis-matching colours
+                            and materials when ordering online — with no way to visualise the final product before
+                            purchase.
+                        </div>
+                        <div class="cs-card__approach">
+                            <span class="cs-card__label">Our Approach</span>
+                            BSL built a real-time 3D product configurator embedded directly into the brand's Shopify
+                            store — letting customers pick colours, materials, and personalisation options with a live
+                            rotating 3D preview.
+                        </div>
+                        <div class="cs-card__outcome">
+                            <span class="cs-card__label">Outcome</span>
+                            Return rate fell from 28% to 11% within 60 days. Conversion rate increased by 34%. Average
+                            order value increased by 18% due to upsell options in the configurator.
+                        </div>
+                        <div class="cs-card__metrics">
+                            <div class="cs-card__metric"><span class="cs-card__metric-val">−61%</span><span
+                                    class="cs-card__metric-lbl">Return rate reduction</span></div>
+                            <div class="cs-card__metric"><span class="cs-card__metric-val">+34%</span><span
+                                    class="cs-card__metric-lbl">Conversion rate</span></div>
+                            <div class="cs-card__metric"><span class="cs-card__metric-val">+18%</span><span
+                                    class="cs-card__metric-lbl">Average order value</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 6. AI Prints -->
+                <div class="cs-card" data-category="ai-design">
+                    <div class="cs-card__media">
+                        <img src="assets/case_ai_prints.png" alt="AI Print Series" class="cs-card__img" />
+                        <div class="cs-card__badge">AI Design</div>
+                    </div>
+                    <div class="cs-card__body">
+                        <div class="cs-card__client">Design Collection Studio</div>
+                        <h2 class="cs-card__title">AI-Generated Seasonal Print Series</h2>
+                        <div class="cs-card__challenge">
+                            <span class="cs-card__label">The Challenge</span>
+                            A design studio needed a 60-print collection for a major retail licensing pitch — with a
+                            3-week deadline and an internal design team of only two people, with no additional budget
+                            for freelancers.
+                        </div>
+                        <div class="cs-card__approach">
+                            <span class="cs-card__label">Our Approach</span>
+                            Using the BSL AI Platform, the team generated and refined the full 60-print collection in 5
+                            working days. Pattern generation, colourway variation, and trend performance scoring were
+                            all handled inside the platform.
+                        </div>
+                        <div class="cs-card__outcome">
+                            <span class="cs-card__label">Outcome</span>
+                            60 production-ready prints delivered in 5 days. Retail license secured. On-demand production
+                            of approved prints fulfilled within 72 hours of sign-off.
+                        </div>
+                        <div class="cs-card__metrics">
+                            <div class="cs-card__metric"><span class="cs-card__metric-val">60</span><span
+                                    class="cs-card__metric-lbl">Prints delivered</span></div>
+                            <div class="cs-card__metric"><span class="cs-card__metric-val">5d</span><span
+                                    class="cs-card__metric-lbl">Total time</span></div>
+                            <div class="cs-card__metric"><span class="cs-card__metric-val">72hr</span><span
+                                    class="cs-card__metric-lbl">Production turnaround</span></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div><!-- end cs-grid -->
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="inner-cta" id="contact">
+        <div class="container">
+            <h2 class="inner-cta__title">Your Project Could Be Next.</h2>
+            <p class="inner-cta__sub">Tell us your challenge and we'll show you how BSL can solve it — digitally,
+                precisely, and sustainably.</p>
+            <a href="mailto:projects@bespokesolutions.rw" class="btn btn--offwhite-dark">Start a Project <span
+                    class="btn-arrow">→</span></a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer__links-band">
+            <div class="footer__links-inner">
+                <div class="footer__col">
+                    <img src="assets/logo.png" alt="BSL Logo" class="footer__col-logo" />
+                    <h4 class="footer__col-title">FOLLOW US</h4>
+                    <div class="footer__socials">
+                        <a href="#" class="social-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" />
+                                <circle cx="12" cy="12" r="4" />
+                                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                            </svg>Instagram</a>
+                        <a href="#" class="social-link"><svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z" />
+                                <circle cx="4" cy="4" r="2" />
+                            </svg>LinkedIn</a>
+                    </div>
+                </div>
+                <div class="footer__col">
+                    <h4 class="footer__col-title">PAGES</h4>
+                    <ul>
+                        <li><a href="index.html#services">SERVICES</a></li>
+                        <li><a href="ai-platform.html">AI PLATFORM</a></li>
+                        <li><a href="case-studies.html">CASE STUDIES</a></li>
+                        <li><a href="about.html">ABOUT US</a></li>
+                        <li><a href="#contact">CONTACT US</a></li>
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <h4 class="footer__col-title">LOCATIONS</h4>
+                    <div class="footer__location">
+                        <div class="footer__location-pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
+                                <circle cx="12" cy="10" r="3" />
+                            </svg></div>
+                        <div><strong>Kigali</strong><span>RWANDA</span></div>
+                    </div>
+                </div>
+                <div class="footer__col">
+                    <h4 class="footer__col-title">CONTACT</h4>
+                    <ul class="footer__contact-list">
+                        <li><span class="footer__contact-label">Email</span><a
+                                href="mailto:hello@bespokesolutions.rw">hello@bespokesolutions.rw</a></li>
+                        <li><span class="footer__contact-label">Projects</span><a
+                                href="mailto:projects@bespokesolutions.rw">projects@bespokesolutions.rw</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer__wordmark-band">
+            <div class="footer__wordmark">BESPOKE SOLUTIONS</div>
+        </div>
+        <div class="footer__bottom">
+            <span>© 2026 Bespoke Solutions Limited. All rights reserved.</span>
+            <div class="footer__bottom-links"><a href="#">Privacy Policy</a><a href="#">Terms</a></div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script>
+        // Filter Tabs
+        const filterTabs = document.querySelectorAll('.filter-tab');
+        const cards = document.querySelectorAll('.cs-card');
+        filterTabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                filterTabs.forEach(t => t.classList.remove('active'));
+                tab.classList.add('active');
+                const filter = tab.dataset.filter;
+                cards.forEach(card => {
+                    const show = filter === 'all' || card.dataset.category === filter;
+                    card.style.display = show ? '' : 'none';
+                    card.style.opacity = show ? '1' : '0';
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>

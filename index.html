@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bespoke Solutions Limited — Creativity Unlocked. Production Redefined.</title>
+    <meta name="description"
+        content="Bespoke Solutions Limited is a Kigali-based design and prototyping company specialising in digital fashion, 3D visualisation, virtual prototyping, and on-demand manufacturing." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600;1,700&family=Inter:wght@300;400;500;600;700&family=Barlow+Condensed:wght@400;600;700;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- ========== NAVIGATION ========== -->
+    <nav class="nav" id="main-nav">
+        <div class="nav__inner">
+            <a href="index.html" class="nav__logo-link">
+                <img src="assets/logo.png" alt="Bespoke Solutions Limited" class="nav__logo-img" />
+                <span class="nav__logo-text">BESPOKE<br /><span>SOLUTIONS</span></span>
+            </a>
+            <ul class="nav__links" id="nav-links">
+                <li class="nav__item nav__item--dropdown">
+                    <a href="#services">SERVICES <span class="nav__chevron">▾</span></a>
+                    <div class="nav__dropdown">
+                        <a href="#services">Bespoke Digital Fashion</a>
+                        <a href="#services">3D Product Visualisation</a>
+                        <a href="#services">Virtual Prototyping</a>
+                        <a href="#services">AI Design Platform</a>
+                        <a href="#services">Digital Sampling & E-Commerce</a>
+                        <a href="#services">On-Demand Manufacturing</a>
+                    </div>
+                </li>
+                <li><a href="#ai-platform">AI PLATFORM</a></li>
+                <li><a href="#work">CASE STUDIES</a></li>
+                <li><a href="about.html">ABOUT US</a></li>
+                <li><a href="#">CAREERS</a></li>
+                <li><a href="#contact" class="nav__cta">CONTACT US</a></li>
+            </ul>
+            <button class="nav__hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="hero">
+        <div class="hero__particles" id="particles"></div>
+        <div class="hero__inner">
+            <div class="hero__content">
+                <div class="hero__eyebrow">Kigali, Rwanda · Est. 2024</div>
+                <h1 class="hero__headline">
+                    <em>Creativity<br />Unlocked.</em><br />
+                    <em>Production<br />Redefined.</em>
+                </h1>
+                <p class="hero__sub">We are a technology-first design and prototyping studio bridging the gap between
+                    creative vision and sustainable production. Using advanced 3D design, AI-powered tooling, and
+                    digital sampling, we eliminate waste, accelerate timelines, and deliver precision — from concept to
+                    creation.</p>
+                <a href="#contact" class="btn btn--offwhite">VIRTUAL CONSULTATION <span class="btn-arrow">→</span></a>
+            </div>
+            <div class="hero__visual" id="hero-visual">
+                <div class="hero__avatar-wrap">
+                    <div class="hero__holo-ring hero__holo-ring--1"></div>
+                    <div class="hero__holo-ring hero__holo-ring--2"></div>
+                    <div class="hero__holo-ring hero__holo-ring--3"></div>
+                    <img src="assets/hero_avatar.png" alt="Digital Fashion Avatar" class="hero__avatar" />
+                    <div class="hero__holo-overlay"></div>
+                    <div class="hero__stats-float hero__stats-float--tl">
+                        <span class="stat-float__val">98%</span>
+                        <span class="stat-float__lbl">Waste Reduction</span>
+                    </div>
+                    <div class="hero__stats-float hero__stats-float--tr">
+                        <span class="stat-float__val">3D</span>
+                        <span class="stat-float__lbl">Prototyping</span>
+                    </div>
+                    <div class="hero__stats-float hero__stats-float--br">
+                        <span class="stat-float__val">AI</span>
+                        <span class="stat-float__lbl">Powered Design</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero__scroll-hint">
+            <span>SCROLL</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ========== WHAT WE DO ========== -->
+    <section class="services" id="services">
+        <div class="services__intro">
+            <div class="services__intro-left">
+                <div class="services__eyebrow">Our Expertise</div>
+                <h2 class="services__title"><em>WHAT<br />WE DO</em></h2>
+            </div>
+            <div class="services__intro-right">
+                <p>Virtual prototyping eliminates material waste before a single metre of fabric is cut. Our seamless
+                    workflow moves from digital creation to physical delivery — enabling customised, sustainable
+                    manufacturing at scale. Through digital sampling, AI-accelerated design, and precision production,
+                    we make creativity viable, repeatable, and beautifully efficient.</p>
+                <div class="services__pillars">
+                    <div class="pillar"><span class="pillar__num">01</span><span>Digital-First</span></div>
+                    <div class="pillar"><span class="pillar__num">02</span><span>Zero-Waste Design</span></div>
+                    <div class="pillar"><span class="pillar__num">03</span><span>On-Demand Production</span></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="services__grid">
+
+            <!-- 1. Digital Fashion -->
+            <div class="svc-card" id="svc-fashion">
+                <div class="svc-card__img-wrap">
+                    <img src="assets/svc_fashion.png" alt="Bespoke Digital Fashion" class="svc-card__img" />
+                </div>
+                <div class="svc-card__body">
+                    <div class="svc-card__num">01</div>
+                    <h3 class="svc-card__title">Bespoke Digital Fashion</h3>
+                    <p class="svc-card__text">Custom digital clothing design for collection development and e-commerce.
+                        From concept sketches to photorealistic garment simulations, we craft every stitch virtually.
+                    </p>
+                    <ul class="svc-card__list">
+                        <li>Collection & Lookbook Development</li>
+                        <li>Garment Simulation & Drape Modelling</li>
+                        <li>E-Commerce Product Renders</li>
+                    </ul>
+                    <a href="#contact" class="svc-card__btn">DISCOVER <span>→</span></a>
+                </div>
+                <div class="svc-card__accent"></div>
+            </div>
+
+            <!-- 2. 3D Visualisation -->
+            <div class="svc-card" id="svc-3dviz">
+                <div class="svc-card__img-wrap">
+                    <img src="assets/svc_3dviz.png" alt="3D Product Visualisation" class="svc-card__img" />
+                </div>
+                <div class="svc-card__body">
+                    <div class="svc-card__num">02</div>
+                    <h3 class="svc-card__title">3D Product Visualisation</h3>
+                    <p class="svc-card__text">Photorealistic 3D renders for products, accessories, and interior spaces.
+                        Transform ideas into compelling visuals that sell before production begins.</p>
+                    <ul class="svc-card__list">
+                        <li>Product & Accessories Rendering</li>
+                        <li>Architectural & Interior Spaces</li>
+                        <li>360° Interactive Views</li>
+                    </ul>
+                    <a href="#contact" class="svc-card__btn">DISCOVER <span>→</span></a>
+                </div>
+                <div class="svc-card__accent"></div>
+            </div>
+
+            <!-- 3. Virtual Prototyping -->
+            <div class="svc-card" id="svc-prototype">
+                <div class="svc-card__img-wrap">
+                    <img src="assets/svc_prototype.png" alt="Virtual Prototyping" class="svc-card__img" />
+                </div>
+                <div class="svc-card__body">
+                    <div class="svc-card__num">03</div>
+                    <h3 class="svc-card__title">Virtual Prototyping</h3>
+                    <p class="svc-card__text">Interactive virtual samples to test and iterate designs before
+                        manufacturing. Reduce approval cycles from weeks to days — and material waste to zero.</p>
+                    <ul class="svc-card__list">
+                        <li>Digital Sample Creation</li>
+                        <li>Iterative Design Review</li>
+                        <li>Fit & Finish Simulation</li>
+                    </ul>
+                    <a href="#contact" class="svc-card__btn">DISCOVER <span>→</span></a>
+                </div>
+                <div class="svc-card__accent"></div>
+            </div>
+
+            <!-- 4. AI Design Platform -->
+            <div class="svc-card" id="svc-ai">
+                <div class="svc-card__img-wrap">
+                    <img src="assets/svc_ai.png" alt="AI Design Platform" class="svc-card__img" />
+                </div>
+                <div class="svc-card__body">
+                    <div class="svc-card__num">04</div>
+                    <h3 class="svc-card__title">AI Design Platform</h3>
+                    <p class="svc-card__text">Subscription-based AI tool for rapid design variation and predictive
+                        sampling. Generate hundreds of colourway and pattern options in minutes, guided by your creative
+                        brief.</p>
+                    <ul class="svc-card__list">
+                        <li>AI Pattern & Texture Generation</li>
+                        <li>Predictive Trend Sampling</li>
+                        <li>Brand-Guided Variation Engine</li>
+                    </ul>
+                    <a href="#contact" class="svc-card__btn">DISCOVER <span>→</span></a>
+                </div>
+                <div class="svc-card__accent"></div>
+            </div>
+
+            <!-- 5. Digital Sampling -->
+            <div class="svc-card" id="svc-sampling">
+                <div class="svc-card__img-wrap">
+                    <img src="assets/svc_sampling.png" alt="Digital Sampling & E-Commerce" class="svc-card__img" />
+                </div>
+                <div class="svc-card__body">
+                    <div class="svc-card__num">05</div>
+                    <h3 class="svc-card__title">Digital Sampling & E-Commerce</h3>
+                    <p class="svc-card__text">Create virtual try-on experiences and reduce returns for online retailers.
+                        Let customers see exactly how products look and fit before committing to a purchase.</p>
+                    <ul class="svc-card__list">
+                        <li>AR Virtual Try-On Integration</li>
+                        <li>E-Commerce Asset Production</li>
+                        <li>Return Reduction Strategy</li>
+                    </ul>
+                    <a href="#contact" class="svc-card__btn">DISCOVER <span>→</span></a>
+                </div>
+                <div class="svc-card__accent"></div>
+            </div>
+
+            <!-- 6. On-Demand Manufacturing -->
+            <div class="svc-card" id="svc-mfg">
+                <div class="svc-card__img-wrap">
+                    <img src="assets/svc_mfg.png" alt="On-Demand Manufacturing" class="svc-card__img" />
+                </div>
+                <div class="svc-card__body">
+                    <div class="svc-card__num">06</div>
+                    <h3 class="svc-card__title">On-Demand Manufacturing</h3>
+                    <p class="svc-card__text">Small-batch production on precision textiles, enabled by digital
+                        pre-production. From screen to garment — with minimal lead time and zero overproduction.</p>
+                    <ul class="svc-card__list">
+                        <li>Precision Textile Printing</li>
+                        <li>Small-Batch Assembly</li>
+                        <li>Digital-to-Physical Fulfilment</li>
+                    </ul>
+                    <a href="#contact" class="svc-card__btn">DISCOVER <span>→</span></a>
+                </div>
+                <div class="svc-card__accent"></div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ========== AI PLATFORM SPOTLIGHT ========== -->
+    <section class="ai-platform" id="ai-platform">
+        <div class="ai-platform__inner">
+            <div class="ai-platform__content">
+                <div class="ai-platform__eyebrow">Proprietary Technology</div>
+                <h2 class="ai-platform__title"><em>The BSL<br />AI Platform</em></h2>
+                <p class="ai-platform__text">Our subscription-based design intelligence layer empowers creative teams to
+                    move faster, iterate smarter, and produce less waste. The platform connects your design brief to our
+                    production pipeline — eliminating the gap between imagination and reality.</p>
+                <div class="ai-platform__features">
+                    <div class="ai-feat">
+                        <div class="ai-feat__icon">⚡</div>
+                        <div><strong>Rapid Iteration</strong>
+                            <p>Generate 100+ design variations in minutes from a single brief.</p>
+                        </div>
+                    </div>
+                    <div class="ai-feat">
+                        <div class="ai-feat__icon">🎯</div>
+                        <div><strong>Predictive Sampling</strong>
+                            <p>AI models predict which designs will perform before sampling.</p>
+                        </div>
+                    </div>
+                    <div class="ai-feat">
+                        <div class="ai-feat__icon">🔗</div>
+                        <div><strong>Production Pipeline</strong>
+                            <p>Direct integration from approved design to digital manufacturing.</p>
+                        </div>
+                    </div>
+                </div>
+                <a href="#contact" class="btn btn--offwhite">Request Platform Access <span
+                        class="btn-arrow">→</span></a>
+            </div>
+            <div class="ai-platform__visual">
+                <div class="ai-platform__screen">
+                    <div class="ai-screen__header">
+                        <div class="ai-screen__dots"><span></span><span></span><span></span></div>
+                        <span>BSL AI Platform — Design Studio</span>
+                    </div>
+                    <div class="ai-screen__body">
+                        <img src="assets/svc_ai.png" alt="AI Platform UI" class="ai-screen__img" />
+                        <div class="ai-screen__overlay">
+                            <div class="ai-metric"><span>247</span><em>Patterns Generated</em></div>
+                            <div class="ai-metric"><span>98%</span><em>Client Approval Rate</em></div>
+                            <div class="ai-metric"><span>6hr</span><em>Collection Turnaround</em></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== OUR WORK ========== -->
+    <section class="work" id="work">
+        <div class="work__header">
+            <div class="work__eyebrow">Portfolio</div>
+            <h2 class="work__title"><em>Our Work.<br />Leaders in Digital Commerce.</em></h2>
+            <p class="work__sub">We bring expert knowledge and a technology-first perspective to every project — setting
+                a new standard for design, prototyping, and production in Africa and beyond.</p>
+        </div>
+
+        <div class="work__grid">
+
+            <!-- Card 1: Virtual Runway (wide) — with info overlay -->
+            <article class="case-card case-card--feature" id="case-runway">
+                <div class="case-card__media">
+                    <img src="assets/case_runway.png" alt="Virtual Runway Collection" class="case-card__img" />
+                    <div class="case-card__overlay"></div>
+                    <div class="case-card__badge">Digital Fashion</div>
+                </div>
+                <div class="case-card__body">
+                    <div class="case-info-box">
+                        <div class="case-info-box__accent"></div>
+                        <h4>Start Your Digital Journey.</h4>
+                        <p>Contact Bespoke Solutions to unlock your brand's virtual potential.</p>
+                        <a href="#contact" class="case-info-box__link">Get in Touch →</a>
+                    </div>
+                    <div class="case-card__meta">
+                        <div class="case-card__brand">Couture Collective Rwanda</div>
+                        <h3 class="case-card__title">Virtual Runway Collection</h3>
+                        <p class="case-card__text">Full digital fashion collection produced entirely in virtual space —
+                            from sketch to rendered catwalk presentation, zero physical samples required.</p>
+                        <div class="case-card__stats">
+                            <div class="stat"><span class="stat__num">0</span><span class="stat__label">Physical
+                                    samples</span></div>
+                            <div class="stat"><span class="stat__num">14d</span><span class="stat__label">Collection
+                                    turnaround</span></div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Card 2: 3D Showroom -->
+            <article class="case-card" id="case-showroom">
+                <div class="case-card__media">
+                    <img src="assets/case_showroom.png" alt="3D Virtual Showroom" class="case-card__img" />
+                    <div class="case-card__overlay"></div>
+                    <div class="case-card__badge">3D Visualisation</div>
+                </div>
+                <div class="case-card__body">
+                    <div class="case-card__brand">Kigali Design Firm</div>
+                    <h3 class="case-card__title">3D Interior Spaces</h3>
+                    <p class="case-card__text">Complete virtual showroom designed and rendered entirely in 3D, enabling
+                        immersive presentations for international clients without physical travel.</p>
+                    <a href="#contact" class="case-card__link">View Project →</a>
+                </div>
+            </article>
+
+            <!-- Card 3: Footwear -->
+            <article class="case-card" id="case-footwear">
+                <div class="case-card__media">
+                    <img src="assets/case_footwear.png" alt="Virtual to Physical Footwear" class="case-card__img" />
+                    <div class="case-card__overlay"></div>
+                    <div class="case-card__badge">Virtual Prototyping</div>
+                </div>
+                <div class="case-card__body">
+                    <div class="case-card__brand">E-Commerce Retailer</div>
+                    <h3 class="case-card__title">Virtual-to-Physical Footwear</h3>
+                    <p class="case-card__text">Digital sneaker prototyping that reduced physical sampling by 90% —
+                        approved digitally, produced precisely.</p>
+                    <a href="#contact" class="case-card__link">View Project →</a>
+                </div>
+            </article>
+
+            <!-- Card 4: Accessories -->
+            <article class="case-card" id="case-accessories">
+                <div class="case-card__media">
+                    <img src="assets/case_accessories.png" alt="On-Demand Accessories" class="case-card__img" />
+                    <div class="case-card__overlay"></div>
+                    <div class="case-card__badge">Manufacturing</div>
+                </div>
+                <div class="case-card__body">
+                    <div class="case-card__brand">African Retail Brand</div>
+                    <h3 class="case-card__title">On-Demand Custom Accessories</h3>
+                    <p class="case-card__text">Small-batch precision-printed accessories delivered in days — custom
+                        patterns, no minimum order quantities.</p>
+                    <a href="#contact" class="case-card__link">View Project →</a>
+                </div>
+            </article>
+
+            <!-- Card 5: Configurator -->
+            <article class="case-card" id="case-configurator">
+                <div class="case-card__media">
+                    <img src="assets/case_configurator.png" alt="Interactive Product Configurator"
+                        class="case-card__img" />
+                    <div class="case-card__overlay"></div>
+                    <div class="case-card__badge">E-Commerce</div>
+                </div>
+                <div class="case-card__body">
+                    <div class="case-card__brand">D2C Fashion Brand</div>
+                    <h3 class="case-card__title">Interactive Product Configurator</h3>
+                    <p class="case-card__text">Real-time 3D product customisation tool embedded into the client's
+                        e-commerce store — driving a 34% uplift in conversion.</p>
+                    <a href="#contact" class="case-card__link">View Project →</a>
+                </div>
+            </article>
+
+            <!-- Card 6: AI Prints -->
+            <article class="case-card" id="case-ai-prints">
+                <div class="case-card__media">
+                    <img src="assets/case_ai_prints.png" alt="AI Generated Print Series" class="case-card__img" />
+                    <div class="case-card__overlay"></div>
+                    <div class="case-card__badge">AI Design</div>
+                </div>
+                <div class="case-card__body">
+                    <div class="case-card__brand">Design Collection Studio</div>
+                    <h3 class="case-card__title">AI-Generated Print Series</h3>
+                    <p class="case-card__text">A 60-print collection generated, refined, and approved through our AI
+                        design platform — produced on-demand with zero overstock.</p>
+                    <a href="#contact" class="case-card__link">View Project →</a>
+                </div>
+            </article>
+
+        </div>
+
+        <div class="work__cta-row">
+            <a href="#contact" class="btn btn--forest">View All Projects</a>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer" id="contact">
+        <div class="footer__cta-band">
+            <div class="footer__cta-inner">
+                <div class="footer__cta-left">
+                    <div class="footer__eyebrow">Ready to Begin?</div>
+                    <h2 class="footer__headline"><em>Let's Build a<br />Sustainable Future.</em></h2>
+                    <p class="footer__sub">Are you ready to accelerate your creative workflow and production efficiency?
+                        Pull up a virtual seat and share your vision with us.</p>
+                    <a href="mailto:hello@bespokesolutions.rw" class="btn btn--offwhite-dark">CONTACT US <span
+                            class="btn-arrow">→</span></a>
+                </div>
+                <div class="footer__cta-right">
+                    <img src="assets/logo.png" alt="Bespoke Solutions Limited" class="footer__logo-large" />
+                </div>
+            </div>
+        </div>
+
+        <div class="footer__links-band">
+            <div class="footer__links-inner">
+                <div class="footer__col">
+                    <img src="assets/logo.png" alt="BSL Logo" class="footer__col-logo" />
+                    <h4 class="footer__col-title">FOLLOW US</h4>
+                    <div class="footer__socials">
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" />
+                                <circle cx="12" cy="12" r="4" />
+                                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                            </svg>
+                            Instagram
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z" />
+                                <circle cx="4" cy="4" r="2" />
+                            </svg>
+                            LinkedIn
+                        </a>
+                        <a href="#" class="social-link" aria-label="TikTok">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.32 6.32 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.75a8.22 8.22 0 004.8 1.54V6.84a4.85 4.85 0 01-1.03-.15z" />
+                            </svg>
+                            TikTok
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer__col">
+                    <h4 class="footer__col-title">PAGES</h4>
+                    <ul>
+                        <li><a href="#services">SERVICES</a></li>
+                        <li><a href="#ai-platform">AI PLATFORM</a></li>
+                        <li><a href="#work">CASE STUDIES</a></li>
+                        <li><a href="about.html">ABOUT US</a></li>
+                        <li><a href="#">CAREERS</a></li>
+                        <li><a href="#contact">CONTACT US</a></li>
+                        <li><a href="#">CLIENT PORTAL</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__col">
+                    <h4 class="footer__col-title">LOCATIONS</h4>
+                    <div class="footer__location">
+                        <div class="footer__location-pin">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
+                                <circle cx="12" cy="10" r="3" />
+                            </svg>
+                        </div>
+                        <div>
+                            <strong>Kigali</strong>
+                            <span>RWANDA</span>
+                        </div>
+                    </div>
+                    <p class="footer__location-note">Serving clients across Africa, Europe and the Americas via
+                        digital-first delivery.</p>
+                </div>
+
+                <div class="footer__col">
+                    <h4 class="footer__col-title">CONTACT</h4>
+                    <ul class="footer__contact-list">
+                        <li>
+                            <span class="footer__contact-label">Email</span>
+                            <a href="mailto:hello@bespokesolutions.rw">hello@bespokesolutions.rw</a>
+                        </li>
+                        <li>
+                            <span class="footer__contact-label">New Business</span>
+                            <a href="mailto:projects@bespokesolutions.rw">projects@bespokesolutions.rw</a>
+                        </li>
+                        <li>
+                            <span class="footer__contact-label">Founder</span>
+                            <span>Mihigo Prince</span>
+                        </li>
+                        <li>
+                            <span class="footer__contact-label">HQ</span>
+                            <span>Kigali, Rwanda</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer__wordmark-band">
+            <div class="footer__wordmark">BESPOKE SOLUTIONS</div>
+            <div class="footer__show-more">SHOW MORE CONTENT →</div>
+        </div>
+
+        <div class="footer__bottom">
+            <span>© 2026 Bespoke Solutions Limited. All rights reserved. Kigali, Rwanda.</span>
+            <div class="footer__bottom-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
